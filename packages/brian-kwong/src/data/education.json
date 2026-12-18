@@ -1,5 +1,19 @@
 [
     {
+        "institution": "University of California, San Diego",
+        "from": "Sep 2026",
+        "to": "Jun 2028",
+        "degree": "M.S.",
+        "fieldOfStudy": "Computer Science",
+        "gpa": 3.80,
+        "keyCourses": [
+            "CSE 210 Software Engineering",
+            "CSE 258 Classification and Recommender Systems",
+            "CSE 240A Computer Architecture"
+        ],
+        "icon": "Code"
+    },
+    {
         "institution": "California Polytechnic State University, SLO",
         "from": "Sep 2022",
         "to": "Jun 2025",
